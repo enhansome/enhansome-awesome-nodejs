@@ -19,7 +19,7 @@
             "open_issues": 24,
             "owner": "sindresorhus",
             "repo": "awesome-nodejs",
-            "stars": 67658,
+            "stars": 67666,
             "topics": [
               "awesome",
               "awesome-list",
@@ -80,10 +80,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-26T22:27:20Z",
-            "open_issues": 47,
+            "open_issues": 48,
             "owner": "sorrycc",
             "repo": "awesome-javascript",
-            "stars": 35035,
+            "stars": 35036,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:30.989Z"
@@ -198,10 +198,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T13:56:23Z",
-            "open_issues": 100,
+            "open_issues": 102,
             "owner": "veggiemonk",
             "repo": "awesome-docker",
-            "stars": 37309,
+            "stars": 37311,
             "topics": [
               "awesome",
               "awesome-list",
@@ -241,7 +241,7 @@
             "open_issues": 111,
             "owner": "ramitsurana",
             "repo": "awesome-kubernetes",
-            "stars": 16150,
+            "stars": 16149,
             "topics": [
               "aws",
               "azure",
@@ -281,7 +281,7 @@
             "open_issues": 109,
             "owner": "donnemartin",
             "repo": "awesome-aws",
-            "stars": 14203,
+            "stars": 14201,
             "topics": [
               "aws",
               "aws-cli",
@@ -352,10 +352,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-04T01:13:20Z",
-            "open_issues": 49,
+            "open_issues": 51,
             "owner": "enaqx",
             "repo": "awesome-react",
-            "stars": 75424,
+            "stars": 75431,
             "topics": [
               "awesome",
               "awesome-list",
@@ -387,7 +387,7 @@
             "open_issues": 120,
             "owner": "vuejs",
             "repo": "awesome-vue",
-            "stars": 73458,
+            "stars": 73457,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:30.989Z"
@@ -408,7 +408,7 @@
             "open_issues": 61,
             "owner": "jondot",
             "repo": "awesome-react-native",
-            "stars": 35713,
+            "stars": 35715,
             "topics": [
               "awesome-list",
               "mobile",
@@ -434,7 +434,7 @@
             "open_issues": 10,
             "owner": "sindresorhus",
             "repo": "awesome-electron",
-            "stars": 27375,
+            "stars": 27377,
             "topics": [
               "awesome",
               "awesome-list",
@@ -478,7 +478,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-10-24T02:24:29Z",
-            "open_issues": 25,
+            "open_issues": 26,
             "owner": "dustinspecker",
             "repo": "awesome-eslint",
             "stars": 4777,
@@ -561,7 +561,7 @@
             "open_issues": 2,
             "owner": "ChromeDevTools",
             "repo": "awesome-chrome-devtools",
-            "stars": 7244,
+            "stars": 7243,
             "topics": [
               "awesome",
               "awesome-list"
@@ -647,7 +647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:01:52.382Z",
+    "last_updated": "2026-11-29T00:41:41.707Z",
     "original_repository_info": {
       "archived": false,
       "description": "🐢🚀 An Awesome list of Awesome lists related to Node.js.",
